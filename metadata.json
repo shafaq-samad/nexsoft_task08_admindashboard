@@ -1,0 +1,5 @@
+{
+  "name": "CorpAdmin",
+  "description": "Enterprise Analytics Admin Dashboard featuring responsive layout, multiple metric tracking, users CRUD tables, inventory controls, systems security reports, and warm nature-inspired color themes.",
+  "requestFramePermissions": []
+}
